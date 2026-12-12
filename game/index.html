@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LENTERA: Menara Kabut — a roguelike deckbuilder</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #0b0e1a;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  canvas {
+    display: block;
+    border-radius: 6px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" role="img"
+  aria-label="LENTERA: Menara Kabut, a roguelike deckbuilder. Climb fifteen foggy floors, fight card battles against telegraphed enemy intents, and defeat the Fog King."></canvas>
+<p class="sr-only" role="status">Click Start the Climb, choose a glowing room on the map, then click cards and enemies to fight. Space ends the turn, D shows the deck, M mutes, P pauses.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
